@@ -18,6 +18,16 @@ sites:
   - name: kerravel.app certificate
     url: kerravel.app
     check: ssl
+  # The download domain for uploaded files. No origin stands behind it yet, so every
+  # path but the root answers 522; the root redirects to www.kerravel.com. The check
+  # asks for that redirect itself (no following), so it tests this domain's zone.
+  - name: kerravelusercontent.download
+    url: https://kerravelusercontent.download/
+    maxRedirects: 0
+    expectedStatusCodes: [301, 302, 307, 308]
+  - name: kerravelusercontent.download certificate
+    url: kerravelusercontent.download
+    check: ssl
   # Not kerravel.dev: Cloudflare Access is in front of it and refuses the probe.
 
 status-website:
