@@ -1,7 +1,7 @@
-url: https://httpbin.org/status/503
-status: down
-code: 503
-responseTime: 164
-lastUpdated: 2026-12-19T18:42:41.593Z
+url: https://httpbin.org/status/200
+status: up
+code: 200
+responseTime: 162
+lastUpdated: 2026-12-19T18:46:17.173Z
 startTime: 2026-12-19T18:42:29.066Z
 generator: Upptime <https://github.com/upptime/upptime>
