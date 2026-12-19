@@ -30,5 +30,7 @@ status-website:
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+
+# The footer is Markdown; Upptime puts it under every page.
+i18n:
+  footer: "[www.kerravel.com](https://www.kerravel.com) · [kerravel.app](https://kerravel.app)"
