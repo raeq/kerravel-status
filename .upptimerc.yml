@@ -29,7 +29,7 @@ status-website:
   introMessage: "Checks from GitHub Actions every 5 minutes; a run can start 10 to 15 minutes late."
   navbar:
     - title: Status
-      href: /
+      href: /kerravel-status/
 
 # The footer is Markdown; Upptime puts it under every page.
 i18n:
