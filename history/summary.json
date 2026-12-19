@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/kerravel.app.ico",
     "slug": "kerravel-app-is-up",
     "status": "down",
-    "uptime": "32.88%",
-    "uptimeDay": "32.88%",
-    "uptimeWeek": "32.88%",
-    "uptimeMonth": "32.88%",
-    "uptimeYear": "32.88%",
-    "time": 68,
-    "timeDay": 68,
-    "timeWeek": 68,
-    "timeMonth": 68,
-    "timeYear": 68,
+    "uptime": "2.39%",
+    "uptimeDay": "2.39%",
+    "uptimeWeek": "2.39%",
+    "uptimeMonth": "2.39%",
+    "uptimeYear": "2.39%",
+    "time": 63,
+    "timeDay": 63,
+    "timeWeek": 63,
+    "timeMonth": 63,
+    "timeYear": 63,
     "dailyMinutesDown": {
-      "2026-12-19": 0
+      "2026-12-19": 8
     }
   },
   {
@@ -25,18 +25,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/kerravel.app.ico",
     "slug": "kerravel-app-reaches-its-database",
     "status": "down",
-    "uptime": "50.48%",
-    "uptimeDay": "50.48%",
-    "uptimeWeek": "50.48%",
-    "uptimeMonth": "50.48%",
-    "uptimeYear": "50.48%",
-    "time": 37,
-    "timeDay": 37,
-    "timeWeek": 37,
-    "timeMonth": 37,
-    "timeYear": 37,
+    "uptime": "2.33%",
+    "uptimeDay": "2.33%",
+    "uptimeWeek": "2.33%",
+    "uptimeMonth": "2.33%",
+    "uptimeYear": "2.33%",
+    "time": 50,
+    "timeDay": 50,
+    "timeWeek": 50,
+    "timeMonth": 50,
+    "timeYear": 50,
     "dailyMinutesDown": {
-      "2026-12-19": 0
+      "2026-12-19": 8
     }
   },
   {
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 85,
-    "timeDay": 85,
-    "timeWeek": 85,
-    "timeMonth": 85,
-    "timeYear": 85,
+    "time": 106,
+    "timeDay": 106,
+    "timeWeek": 106,
+    "timeMonth": 106,
+    "timeYear": 106,
     "dailyMinutesDown": {}
   },
   {
@@ -73,6 +73,24 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Planted outage",
+    "url": "https://httpbin.org/status/503",
+    "icon": "https://icons.duckduckgo.com/ip3/httpbin.org.ico",
+    "slug": "planted-outage",
+    "status": "down",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 164,
+    "timeDay": 164,
+    "timeWeek": 164,
+    "timeMonth": 164,
+    "timeYear": 164,
     "dailyMinutesDown": {}
   }
 ]
