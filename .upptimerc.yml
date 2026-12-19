@@ -18,9 +18,6 @@ sites:
   - name: kerravel.app certificate
     url: kerravel.app
     check: ssl
-  # Planted outage of raeq/keravel#1153, step 6: removed once it has opened and closed an issue.
-  - name: Planted outage
-    url: https://httpbin.org/status/200
   # Not kerravel.dev: Cloudflare Access is in front of it and refuses the probe.
 
 status-website:
